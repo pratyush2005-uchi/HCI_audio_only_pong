@@ -47,3 +47,9 @@ python pong-audio-player-no-aubio.py p1        # or p2 for the right side
 - MENU_COMMANDS = ["start", "easy", "hard", "insane", "level", "score", "hello", "commands"]
 - TUTORIAL_COMMANDS = ["skip", "start"] 
 - PLAY_COMMANDS = ["pause", "power", "score"]
+
+**AI Statement:**
+- I did end up using AI in this assignment.
+- All the design choices for the game are mine - I can explain how I tested many different ideas and why I decided on these ones. 
+- But I did need help with the code towards the end due to time pressure, as I needed to quickly cycle through ideas and fix hiccups with libraries I wasn't familiar with. I also used AI for coding the tutorial at the end, but that code is fairly simple, and it was mostly to save time. I can explain why I set up the tutorial this way.
+- I understand that AI use isn't recommended. I'm sorry; I realize that I could've relied less on AI if I had managed my time better.
